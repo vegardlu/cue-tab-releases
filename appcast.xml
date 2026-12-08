@@ -6,6 +6,14 @@
         <description>Updates for Cue Tab.</description>
         <language>en</language>
         <item>
+            <title>0.2.1</title>
+            <pubDate>Tue, 08 Dec 2026 06:58:12 +0100</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/vegardlu/cue-tab-releases/releases/download/v0.2.1/CueTab-0.2.1.dmg" sparkle:edSignature="jtztS3F+RrUSEXiSNhE4MrsDnc23601iATIEOuo4TRSj2c8gl1T/YMk/AeQqGJHOPKmvs4r2AueK5T7RDDrBDQ==" length="2976915" type="application/octet-stream" />
+        </item>
+        <item>
             <title>0.2.0</title>
             <pubDate>Tue, 08 Dec 2026 06:42:58 +0100</pubDate>
             <sparkle:version>7</sparkle:version>
